@@ -1,5 +1,3 @@
-//weather API login email: funding-retries-0j@icloud.com
-// password: bykgUv-fuhpu9-diqded
 
 
 const app = Vue.createApp({
